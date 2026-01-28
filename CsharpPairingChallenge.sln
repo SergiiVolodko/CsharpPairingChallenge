@@ -4,6 +4,8 @@ VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CsharpPairingChallenge.Tests", "test\CsharpPairingChallenge.Tests\CsharpPairingChallenge.Tests.csproj", "{C4C5ECBD-7A7B-0744-F1C5-009ED8CA254A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CsharpPairingChallenge.API", "src\CsharpPairingChallenge.API\CsharpPairingChallenge.API.csproj", "{0C9981D5-1A85-4582-BF32-312D6184E269}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -14,6 +16,10 @@ Global
 		{C4C5ECBD-7A7B-0744-F1C5-009ED8CA254A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C4C5ECBD-7A7B-0744-F1C5-009ED8CA254A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C4C5ECBD-7A7B-0744-F1C5-009ED8CA254A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C9981D5-1A85-4582-BF32-312D6184E269}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C9981D5-1A85-4582-BF32-312D6184E269}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C9981D5-1A85-4582-BF32-312D6184E269}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C9981D5-1A85-4582-BF32-312D6184E269}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
